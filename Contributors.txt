@@ -1,3 +1,4 @@
 #contributors
--Dalitso Ngulube
--Namooya Mwiinga
+
+- Dalitso Ngulube    -Owner
+- Namooya Mwiinga    -Contributor
